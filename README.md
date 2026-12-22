@@ -3,8 +3,8 @@
 DataO 的 PostgreSQL + ClickHouse 结构与初始化数据升级工具。
 
 - 现场使用说明：[DoEnv Jar使用文档.md](DoEnv%20Jar使用文档.md)
-- 当前内置基准：`2026-09-29`
-- 可执行包：`DoEnv20260929.jar`
+- 当前内置基准：`2026-12-22`
+- 可执行包：`DoEnv20261222.jar`
 - Java：21
 
 构建命令：
